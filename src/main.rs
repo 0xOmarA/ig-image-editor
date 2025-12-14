@@ -315,6 +315,7 @@ pub struct ImageDeclaration {
     pub title: String,
 
     /// The path of the image.
+    #[serde(alias = "image_path")]
     pub path: PathBuf,
 }
 
